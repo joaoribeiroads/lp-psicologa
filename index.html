@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. Geovana | Psicóloga Clínica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #4A5568;
+        }
+
+        h1,
+        h2,
+        h3,
+        .serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero-bg {
+            background: linear-gradient(to right, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.2)),
+                url('https://images.unsplash.com/photo-1495653797063-114787b77b23?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .btn-primary {
+            background-color: #2D4F43;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #3d6b5b;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+
+    <header class="fixed w-full bg-white/80 backdrop-blur-md z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold text-gray-800">Dra. <span class="text-[#2D4F43]">Geovana</span></div>
+            <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest text-gray-600">
+                <a href="#inicio" class="hover:text-[#2D4F43]">Início</a>
+                <a href="#servicos" class="hover:text-[#2D4F43]">Serviços</a>
+                <a href="#sobre" class="hover:text-[#2D4F43]">Sobre</a>
+                <a href="#depoimentos" class="hover:text-[#2D4F43]">Depoimentos</a>
+                <a href="#contato" class="hover:text-[#2D4F43]">Contato</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-2xl">
+                <p class="text-sm tracking-[0.2em] text-gray-500 mb-2 uppercase">Psicóloga • CRP 00/00000</p>
+                <h1 class="text-6xl md:text-8xl text-[#2D4F43] mb-6 leading-tight">Dra. Geovana<br><span
+                        class="italic"></span></h1>
+                <p class="text-xl text-gray-600 mb-10 leading-relaxed">
+                    Cuidando da sua saúde mental com acolhimento, ética e um olhar individualizado para cada história.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contato"
+                        class="btn-primary text-white px-8 py-4 rounded-lg text-center font-semibold">Agendar
+                        Consulta</a>
+                    <a href="#sobre"
+                        class="border border-[#2D4F43] text-[#2D4F43] px-8 py-4 rounded-lg text-center font-semibold hover:bg-[#2D4F43] hover:text-white transition-all">Saiba
+                        Mais</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <p class="text-xs tracking-widest text-gray-400 uppercase mb-2 italic">Especialidades</p>
+                <h2 class="text-4xl text-[#2D4F43]">Como posso te ajudar</h2>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow text-center">
+                    <div class="text-[#2D4F43] text-3xl mb-4"><i class="fas fa-user-friends"></i></div>
+                    <h3 class="text-xl mb-4 text-gray-800">Terapia Individual</h3>
+                    <p class="text-sm text-gray-500 leading-relaxed">Sessões personalizadas focadas no autoconhecimento
+                        e superação de desafios.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow text-center">
+                    <div class="text-[#2D4F43] text-3xl mb-4"><i class="fas fa-heart"></i></div>
+                    <h3 class="text-xl mb-4 text-gray-800">Terapia de Casal</h3>
+                    <p class="text-sm text-gray-500 leading-relaxed">Fortalecimento de vínculos e melhora na comunicação
+                        do relacionamento.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow text-center">
+                    <div class="text-[#2D4F43] text-3xl mb-4"><i class="fas fa-brain"></i></div>
+                    <h3 class="text-xl mb-4 text-gray-800">Ansiedade e Depressão</h3>
+                    <p class="text-sm text-gray-500 leading-relaxed">Tratamento especializado baseado em abordagens
+                        clínicas validadas.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow text-center">
+                    <div class="text-[#2D4F43] text-3xl mb-4"><i class="fas fa-seedling"></i></div>
+                    <h3 class="text-xl mb-4 text-gray-800">Desenvolvimento Pessoal</h3>
+                    <p class="text-sm text-gray-500 leading-relaxed">Orientação para quem busca crescimento e uma vida
+                        mais plena.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-24">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-16">
+            <div class="w-full md:w-1/2">
+                <div
+                    class="bg-gray-200 aspect-[3/4] rounded-2xl flex items-center justify-center text-4xl text-gray-400 font-bold overflow-hidden">
+                    <img src="psicologa.png.png" alt="Foto da Psicóloga" class="w-full h-full object-cover">
+                </div>
+            </div>
+            <div class="w-full md:w-1/2">
+                <p class="text-xs tracking-widest text-gray-400 uppercase mb-2">Sobre mim</p>
+                <h2 class="text-4xl text-[#2D4F43] mb-8">Sua jornada de autoconhecimento começa aqui</h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    Sou psicóloga clínica com mais de 12 anos de experiência, graduada pela Unesc e especialista
+                    em desenvlvimento pessoal.
+                </p>
+                <p class="text-gray-600 mb-10 leading-relaxed">
+                    Atendo presencialmente em São Paulo e também online, para que a terapia se encaixe na sua rotina de
+                    forma leve e acolhedora.
+                </p>
+                <div class="grid grid-cols-3 gap-4 border-t pt-10">
+                    <div>
+                        <div class="text-2xl font-bold text-[#2D4F43] italic">+500</div>
+                        <div class="text-xs text-gray-400 uppercase">Pacientes atendidos</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-[#2D4F43] italic">12</div>
+                        <div class="text-xs text-gray-400 uppercase">Anos de experiência</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold text-[#2D4F43] italic">5★</div>
+                        <div class="text-xs text-gray-400 uppercase">Avaliação no Google</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="py-24 bg-[#2D4F43]/5">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <p class="text-xs tracking-widest text-gray-400 uppercase mb-2">Depoimentos</p>
+                <h2 class="text-4xl text-[#2D4F43]">O que dizem meus pacientes</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl italic text-gray-600 border border-gray-100">
+                    "A terapia mudou completamente minha relação comigo mesma. Me sinto mais confiante e em paz."
+                    <p class="mt-6 not-italic font-bold text-gray-800 text-sm">— Maria S.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl italic text-gray-600 border border-gray-100">
+                    "Encontrei um espaço seguro para falar sobre o que realmente importa. A Dra. é incrível."
+                    <p class="mt-6 not-italic font-bold text-gray-800 text-sm">— João P.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl italic text-gray-600 border border-gray-100">
+                    "Finalmente encontrei uma profissional que me faz sentir acolhida desde a primeira sessão."
+                    <p class="mt-6 not-italic font-bold text-gray-800 text-sm">— Ana L.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-16">
+                <div class="w-full md:w-1/2">
+                    <p class="text-xs tracking-widest text-gray-400 uppercase mb-2">Contato</p>
+                    <h2 class="text-4xl text-[#2D4F43] mb-6 leading-tight">Agende sua primeira sessão</h2>
+                    <p class="text-gray-500 mb-10">O primeiro passo é sempre o mais importante. Entre em contato e vamos
+                        juntos nessa jornada.</p>
+
+                    <a href="https://wa.me/5500000000000"
+                        class="btn-primary text-white px-8 py-4 rounded-lg inline-flex items-center gap-3 mb-10">
+                        <i class="fab fa-whatsapp"></i> Agendar pelo WhatsApp
+                    </a>
+
+                    <div class="space-y-4 text-gray-600">
+                        <p><i class="fas fa-phone mr-3 text-[#2D4F43]"></i> (00) 00000-0000</p>
+                        <p><i class="fas fa-envelope mr-3 text-[#2D4F43]"></i> email@psicologa.com.br</p>
+                        <p><i class="fas fa-map-marker-alt mr-3 text-[#2D4F43]"></i> Rua, 123 - SP</p>
+                        <p><i class="fas fa-clock mr-3 text-[#2D4F43]"></i> Seg. a Sex. - 8h às 20h</p>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 bg-gray-50 p-8 rounded-2xl">
+                    <h3 class="text-2xl mb-6 text-[#2D4F43]">Envie uma mensagem</h3>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Seu nome completo"
+                            class="w-full p-4 rounded-lg border focus:outline-none focus:border-[#2D4F43]">
+                        <input type="email" placeholder="Seu melhor e-mail"
+                            class="w-full p-4 rounded-lg border focus:outline-none focus:border-[#2D4F43]">
+                        <textarea placeholder="Como posso ajudar?" rows="4"
+                            class="w-full p-4 rounded-lg border focus:outline-none focus:border-[#2D4F43]"></textarea>
+                        <button type="submit" class="w-full btn-primary text-white p-4 rounded-lg font-bold">Enviar
+                            Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white py-12 border-t">
+        <div class="container mx-auto px-6 text-center">
+            <h4 class="text-xl font-bold mb-2">Dra. Geovana</h4>
+            <p class="text-sm text-gray-400 mb-8">CRP 00/00000 • Psicóloga Clínica</p>
+            <div class="flex justify-center space-x-6 mb-8 text-gray-400">
+                <a href="#"><i class="fab fa-instagram text-xl"></i></a>
+                <a href="#"><i class="fab fa-linkedin text-xl"></i></a>
+            </div>
+            <p class="text-xs text-gray-400 uppercase tracking-widest">&copy; 2026 - Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
